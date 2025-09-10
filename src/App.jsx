@@ -5,7 +5,7 @@ import Dashboard from './pages/Dashboard';
 import SupportCenter from './pages/SupportCenter';
 import PersonalIncomeTaxGuide from './pages/PersonalIncomeTaxGuide';
 import Services from './pages/Services';
-import Home from './pages/Home';
+import Home from './pages/Home'; 
 import WithholdingTaxGuide from './pages/WithholdingTaxGuide';
 import WithholdingTaxGuideOne from './pages/WithholdingTaxGuideOne';
 import RentalIncomeTaxGuide from './pages/RentalIncomeTaxGuide';
